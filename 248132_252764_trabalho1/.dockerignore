@@ -1,0 +1,42 @@
+# Arquivos de dados gerados
+data/*.csv
+data/*.png
+data/*.txt
+
+# Binários compilados
+loadbalancer
+loadbalancer-test
+
+# Arquivos de desenvolvimento
+.git
+.gitignore
+*.md
+.DS_Store
+.vscode
+.idea
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Arquivos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+
+# Arquivos Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
